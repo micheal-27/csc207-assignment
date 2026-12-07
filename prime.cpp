@@ -1,5 +1,6 @@
 // Name: Micheal Ayomide Aguda
 // Matric No: 250115023
+// Department: Computer Science Education
 // Program: Determine whether a number is prime
 
 #include <iostream>
